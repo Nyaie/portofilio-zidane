@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muhammad Zidane Sanjaya</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="wrapper">
+            <div class="logo">ZIDANE.</div>
+            <ul class="menu-list" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#portfolio">Proyek</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="hamburger-menu" id="hamburger-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div> <div class="hero-content">
+            <img src="your-photo.jpg" alt="Muhammad Zidane Sanjaya" class="profile-photo"> 
+            <p>Halo, saya adalah</p>
+            <h1>Muhammad Zidane Sanjaya</h1>
+            <p class="tagline">Spesialis Operasional &amp; Finishing Berpengalaman</p>
+            <a href="#experience" class="cta-button">Jelajahi Pengalaman Kerja</a>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-section wrapper">
+        <div class="stat-item">
+            <i class="fas fa-briefcase"></i>
+            <h3>1.5+ Tahun</h3>
+            <p>Pengalaman Kerja di Industri Manufaktur</p>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-wrench"></i>
+            <h3>3 Peran Utama</h3>
+            <p>Checker, Painting, &amp; Warehouse</p>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-lightbulb"></i>
+            <h3>1 Proyek IOT</h3>
+            <p>Otomasi Penyiraman Tanaman (SMK)</p>
+        </div>
+    </section>
+    
+    <section id="experience" class="wrapper">
+        <h2>PENGALAMAN KERJA</h2>
+        <div class="experience-grid">
+            <div class="job-card">
+                <h3>OPERATOR FINISHING (checker)</h3>
+                <p class="company-name">PT PANASONIC GOBEL ENERGY INDONESIA</p>
+                <span class="duration-tag">Mei 2023 - April 2024</span>
+                <p>Melakukan QC dan *sampling* baterai secara berkala untuk mencegah kelolosan produk cacat.</p>
+                <a class="toggle-link" onclick="toggleDetails('panasonic')">Lihat Detail</a>
+                <ul id="panasonic" class="job-details hidden">
+                    <li>Pemeriksaan baterai menggunakan mesin manual.</li>
+                    <li>Menyeting mesin *checker* sesuai spesifikasi.</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h3>OPERATOR PRODUKSI (painting)</h3>
+                <p class="company-name">PT RESIN PLATING TECHNOLOGY</p>
+                <span class="duration-tag">Nov 2022 - Jan 2023</span>
+                <p>Bertanggung jawab pada proses *masking*, *polesh*, dan 4S untuk menaikkan rasio OK langsung.</p>
+                <a class="toggle-link" onclick="toggleDetails('resin')">Lihat Detail</a>
+                <ul id="resin" class="job-details hidden">
+                    <li>Mematuhi semua prosedur keselamatan kerja.</li>
+                    <li>Membantu *painter* menyiapkan alat dan material.</li>
+                </ul>
+            </div>
+            <div class="job-card">
+                <h3>WAREHOUSE OPERATOR</h3>
+                <p class="company-name">PT A.T.A INTERNATIONAL</p>
+                <span class="duration-tag">Sept - Nov 2024</span>
+                <p>Menyusun, bongkar muat, *wrapping* dan *packing* baja ringan untuk pengiriman luar negeri.</p>
+                <a class="toggle-link" onclick="toggleDetails('ata')">Lihat Detail</a>
+                <ul id="ata" class="job-details hidden">
+                    <li>Menata baja ringan sesuai standar keselamatan gudang.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="wrapper">
+        <h2>PROYEK UTAMA</h2>
+        <div class="project-card">
+            <h3>Alat Penyiram Tanaman Berbasis IOT (Otomasi)</h3>
+            <p class="project-source">Proyek Akhir SMK Negeri 15 Kota Bekasi</p>
+            <p>Proyek ini menunjukkan pemahaman dasar saya tentang otomasi proses, integrasi sistem, dan implementasi teknologi untuk efisiensi—keahlian yang sangat relevan untuk meningkatkan produktivitas operasional di perusahaan manufaktur.</p>
+            <a href="#" class="cta-button-small">Simulasi Detail Proyek</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script> 
+</body>
+</html>
